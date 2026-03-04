@@ -187,8 +187,10 @@ export default function CanvasClient({
     useEffect(() => {
         const ydoc = new Y.Doc();
 
+        const WS_URL = process.env.NEXT_PUBLIC_WS_URL!
+
         const provider = new WebsocketProvider(
-            "ws://localhost:1234",
+            WS_URL,
             canvasId,
             ydoc
         );
